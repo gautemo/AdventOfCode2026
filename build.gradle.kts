@@ -11,6 +11,7 @@ repositories {
 }
 
 dependencies {
+    implementation("tools.aqua:z3-turnkey:5.3.3")
     testImplementation(kotlin("test"))
     testImplementation("de.infix.testBalloon:testBalloon-framework-core:1.2.0")
 }

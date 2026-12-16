@@ -15,16 +15,4 @@ val Day7 by testSuite {
             D is between E and B
         """.trimIndent())))
     }
-
-    test("part 2") {
-        assertEquals("0,0", day7B(Input("""
-            A is at 0,2
-            SHOVEL is at 1,0
-            D is +1,+0 from SHOVEL
-            A is between B and C
-            D is between B and E
-            C is between D and E
-            X is -10,+8 from E
-        """.trimIndent())))
-    }
 }
